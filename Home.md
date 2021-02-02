@@ -11,5 +11,11 @@ Please refer to file
 * `README` for general installation and usage instructions
 * `CONTRIBUTING` for directions on how to contribute
 
+## Obtaining the source
+
+If you're a developer, you're encouraged to obtain the software from the [VCS repository](https:gitlab.com/courselab/ttsnake)
+
+If you're an end user and just want to build and install the software, you may more conveniently get as a distribution tarball.
+
 ## Distribution tarballs
 
