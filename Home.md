@@ -19,4 +19,4 @@ If you're an end user and just want to build and install the software, you may m
 
 ## Distribution tarballs
 
-[* v0.0.1 ](https://github.com/courselab/ttsnake/releases/download/v0.0.1/textronsnake-0.0.1.tar.gz), pre-alpha, towards 0.1.0
+* [v0.0.1-alpha ](https://github.com/courselab/ttsnake/releases/download/b0.1.0-alpha/ttsnake-0.1.0-alpha.tar.gz), first public interface, towards 0.1.0, alpha stage
